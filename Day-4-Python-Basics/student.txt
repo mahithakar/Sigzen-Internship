@@ -1,0 +1,4 @@
+Name: Mahi
+Course: BSc IT
+Subject: Python
+Semester: 5
